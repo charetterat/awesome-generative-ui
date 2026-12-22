@@ -436,5 +436,6 @@ The gate fails loudly if a cited source goes dark, so the index cannot silently 
 - [awesome-jev-essentials](https://github.com/charetterat/awesome-jev-essentials) — a focused index of Jev projects, comparisons, and stack notes.
 - [Bunny CDN vs Cloudflare R2 and S3 egress cost](https://github.com/charetterat/bunny-cdn-vs-cloudflare-r2-and-s3-egress-cost) — monthly delivery cost comparisons at explicit workload scales.
 - [Systeme.io vs self-hosted funnel cost](https://github.com/charetterat/systeme-io-vs-self-hosted-funnel-cost) — hosted funnel pricing compared with maintained self-hosted stacks.
+- [CometAPI vs OpenRouter & Direct APIs: Multi-Model LLM Pricing (2026)](https://github.com/charetterat/cometapi-vs-openrouter-api-pricing-2026) — Unified $/1M token comparison across Sonnet 5.6, Opus 5.6, and GPT-6.3 Astra.
 - [AI agent automation pricing guide](https://github.com/charetterat/ai-agent-automation-pricing-guide) — hosted workspaces and voice studios compared with separate subscriptions and self-hosted alternatives.
 - [AI search visibility SEO stack](https://github.com/charetterat/ai-search-visibility-seo-stack) — managed visibility tools compared with open-source crawler workflows.
