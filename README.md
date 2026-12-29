@@ -4,10 +4,10 @@
 
 **The ecosystem index for Generative UI — where an agent's output is a rendered interface, not a wall of text.**
 
-Protocols, frameworks, component libraries, platform renderers, adapters, and real apps. 31 repositories across 5 languages — every entry a real, independently-usable project, verified live.
+Protocols, frameworks, component libraries, platform renderers, adapters, and real apps. 32 repositories across 5 languages — every entry a real, independently-usable project, verified live.
 
 [![Sources Verified](https://img.shields.io/badge/CI-Sources%20Verified-brightgreen)](scripts/verify_sources.py)
-[![Repos](https://img.shields.io/badge/repos-31-blue)](https://github.com/topics/generative-ui)
+[![Repos](https://img.shields.io/badge/repos-32-blue)](https://github.com/topics/generative-ui)
 [![License](https://img.shields.io/badge/license-CC--BY--4.0-lightgrey.svg)](LICENSE)
 
 > ⛔ **Not affiliated with any project listed.** Star counts are a live snapshot (2026-11-05).
@@ -50,7 +50,7 @@ It is a **young, fast-moving category** (most of the projects below shipped in 2
 ```
 Generative UI  ·  the model emits a UI spec, the client renders components
 │
-├── 🏗️ Frameworks & SDKs  →  CopilotKit · json-render · tambo · OpenIntelligentUI · prefab · flama · threadplane · moi
+├── 🏗️ Frameworks & SDKs  →  CopilotKit · json-render · tambo · OpenIntelligentUI · prefab · flama · threadplane · moi · mdocui
 ├── 🧩 Component Libraries  →  assistant-ui · langui · flutter_chat_ui
 ├── 🖥️ Platform Renderers  →  AGenUI · A2UI-Android · a2ui-vue · ngx-json-render · termite
 ├── 🔌 Framework Adapters & Examples  →  gemini-chatbot · langgraphjs-gen-ui-examples · gen-ui-python · gen-ui · ai-sdk-preview-rsc-genui
@@ -86,6 +86,7 @@ End-to-end frameworks that own the loop from model output to rendered UI. Pick b
 | [flama](https://github.com/vortico/flama) | Framework · Python | Python | 301 |
 | [threadplane](https://github.com/cacheplane/threadplane) | Infrastructure | TypeScript | 305 |
 | [moi](https://github.com/molefrog/moi) | Workspace | TypeScript | 183 |
+| [mdocui](https://github.com/mdocui/mdocui) | Library · React/Web Components | TypeScript | 46 |
 
 ### 🧩 3. Component Libraries
 
@@ -239,6 +240,14 @@ The open-source thread-plane for agents: chat, durable threads, and generative U
 Agent-agnostic generative UI workspace — give any agent a shared canvas.
 
 - **Key capabilities:** agent-agnostic canvas
+
+#### [mdocui](https://github.com/mdocui/mdocui) · ★46
+
+> **Library · React/Web Components** · `MIT`
+
+Generative UI library where the model writes Markdown with inline Markdoc `{% %}` component tags, and the client renders both as the reply streams in.
+
+- **Key capabilities:** Markdown + `{% %}` tags · React · web components
 
 ---
 

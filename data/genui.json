@@ -151,6 +151,17 @@
           "role": "Workspace",
           "what": "Agent-agnostic generative UI workspace — give any agent a shared canvas.",
           "key_capabilities": "agent-agnostic canvas"
+        },
+        {
+          "name": "mdocui",
+          "repo": "mdocui/mdocui",
+          "url": "https://github.com/mdocui/mdocui",
+          "stars": 46,
+          "language": "TypeScript",
+          "license": "MIT",
+          "role": "Library · React/Web Components",
+          "what": "Generative UI library where the model writes Markdown with inline Markdoc `{% %}` component tags, and the client renders both as the reply streams in.",
+          "key_capabilities": "Markdown + `{% %}` tags · React · web components"
         }
       ]
     },
@@ -452,6 +463,11 @@
       "name": "moi",
       "url": "https://github.com/molefrog/moi",
       "expected_token": "molefrog/moi"
+    },
+    {
+      "name": "mdocui",
+      "url": "https://github.com/mdocui/mdocui",
+      "expected_token": "mdocui/mdocui"
     },
     {
       "name": "assistant-ui",
